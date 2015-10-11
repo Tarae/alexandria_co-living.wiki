@@ -1,4 +1,5 @@
 Where can I buy groceries?
+
 There is a [SafeWay](http://local.safeway.com/ca/palo-alto-1682.html), [Whole Foods](http://www.wholefoodsmarket.com/stores/paloalto), and [Trader Joe's](http://www.yelp.com/biz/trader-joes-palo-alto) within biking distance.
 
 How do I borrow a bike?
